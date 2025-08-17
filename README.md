@@ -1,0 +1,1 @@
+# FoxClip-sample-plugin
