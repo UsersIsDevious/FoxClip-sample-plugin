@@ -9,7 +9,7 @@ find_package(FoxclipPluginHeaders REQUIRED)
 
 # --- プラグイン本体（OBS 非依存・ヘッダだけでOK）---
 add_library(foxclip-plugin MODULE src/plugin-main.c)
-target_link_libraries(foxclip-plugin PRIVATE Foxclip::plugin_headers)
+target_link_libraries(foxclip-plugin PRIVATE Foxclip::PluginHeaders)
 
 # Windows でエクスポートを楽に（__declspec(dllexport) を自動付与）
 set_target_properties(foxclip-plugin PROPERTIES
